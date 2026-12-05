@@ -8,14 +8,31 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 <!-- insertion marker -->
 ## Unreleased
 
-<small>[Compare with latest](https://github.com/pmoscode-helm/gotify/compare/gotify-0.6.2...HEAD)</small>
+<small>[Compare with latest](https://github.com/pmoscode-helm/gotify/compare/gotify-0.8.1...HEAD)</small>
 
 ### Features
 
-- update image to v 2.8.0 ([46fe305](https://github.com/pmoscode-helm/gotify/commit/46fe305194db900bf8b28245001b6ee3720aac90) by Peter Motzko).
-- update image to v 2.7.3 ([c53f3b3](https://github.com/pmoscode-helm/gotify/commit/c53f3b3b6eae51cf2593d5ead68688501c633ea2) by Peter Motzko).
+- update image to v 3.1.1 ([9c21c9c](https://github.com/pmoscode-helm/gotify/commit/9c21c9c492d96923a76cd0a8f61e1500810d252b) by Peter Motzko).
+- update image to v 2.9.1 ([5cf8900](https://github.com/pmoscode-helm/gotify/commit/5cf8900189972f5b3ca290d9a21896696f3f65a3) by Peter Motzko).
 
 <!-- insertion marker -->
+## [gotify-0.8.1](https://github.com/pmoscode-helm/gotify/releases/tag/gotify-0.8.1) - 2026-02-16
+
+<small>[Compare with gotify-0.8.0](https://github.com/pmoscode-helm/gotify/compare/gotify-0.8.0...gotify-0.8.1)</small>
+
+### Features
+
+- update image to v 2.9.0 ([8cfcd99](https://github.com/pmoscode-helm/gotify/commit/8cfcd99fe69aaf3ca7da3c787855ecd2e05244e4) by Peter Motzko).
+
+## [gotify-0.8.0](https://github.com/pmoscode-helm/gotify/releases/tag/gotify-0.8.0) - 2026-01-03
+
+<small>[Compare with gotify-0.6.2](https://github.com/pmoscode-helm/gotify/compare/gotify-0.6.2...gotify-0.8.0)</small>
+
+### Features
+
+- update image to v 2.8.0 ([e189481](https://github.com/pmoscode-helm/gotify/commit/e18948102e0a00a284e83cba438003db403e3f31) by Peter Motzko).
+- update image to v 2.7.3 ([c53f3b3](https://github.com/pmoscode-helm/gotify/commit/c53f3b3b6eae51cf2593d5ead68688501c633ea2) by Peter Motzko).
+
 ## [gotify-0.6.2](https://github.com/pmoscode-helm/gotify/releases/tag/gotify-0.6.2) - 2025-09-23
 
 <small>[Compare with gotify-0.6.1](https://github.com/pmoscode-helm/gotify/compare/gotify-0.6.1...gotify-0.6.2)</small>

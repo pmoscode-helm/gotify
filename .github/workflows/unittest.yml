@@ -11,12 +11,12 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
-    container: alpine/helm:3.19.0
+    container: alpine/helm:4.3.2
     permissions:
       checks: write
       pull-requests: write
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Install unittest bin
         run: helm plugin install https://github.com/helm-unittest/helm-unittest.git
 
@@ -24,7 +24,7 @@ jobs:
         run: helm unittest -t JUnit -o test_result.xml .
 
       - name: Publish Test Results
-        uses: EnricoMi/publish-unit-test-result-action@v2.20.0
+        uses: EnricoMi/publish-unit-test-result-action@v2.26.0
         if: always()
         with:
           files: |
