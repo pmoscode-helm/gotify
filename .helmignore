@@ -34,3 +34,4 @@ pipeline/
 renovate.json
 Taskfile.yaml
 .helmignore
+.claude/
