@@ -78,3 +78,45 @@ tests:
           content:
             name: GOTIFY_SERVER_STREAM_ALLOWEDORIGINS
             value: "a.example.com,b.example.com"
+
+  - it: should render maxBodyBytes when set
+    template: templates/deployment.yaml
+    set:
+      server.maxBodyBytes: 52428800
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: GOTIFY_SERVER_MAX_BODY_BYTES
+            value: "52428800"
+
+  - it: should pass maxBodyBytes given as string through unchanged
+    template: templates/deployment.yaml
+    set:
+      server.maxBodyBytes: "1048576"
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: GOTIFY_SERVER_MAX_BODY_BYTES
+            value: "1048576"
+
+  - it: should render maxBodyBytes 0 to disable the limit
+    template: templates/deployment.yaml
+    set:
+      server.maxBodyBytes: 0
+    asserts:
+      - contains:
+          path: spec.template.spec.containers[0].env
+          content:
+            name: GOTIFY_SERVER_MAX_BODY_BYTES
+            value: "0"
+
+  - it: should not render maxBodyBytes by default
+    template: templates/deployment.yaml
+    asserts:
+      - notContains:
+          path: spec.template.spec.containers[0].env
+          any: true
+          content:
+            name: GOTIFY_SERVER_MAX_BODY_BYTES

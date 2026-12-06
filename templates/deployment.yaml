@@ -44,6 +44,14 @@ spec:
             - name: GOTIFY_SERVER_STREAM_ALLOWEDORIGINS
               value: {{ .Values.server.streamAllowedOrigins | quote }}
             {{- end }}
+            {{- if ne (toString .Values.server.maxBodyBytes) "" }}
+            - name: GOTIFY_SERVER_MAX_BODY_BYTES
+              {{- if kindIs "string" .Values.server.maxBodyBytes }}
+              value: {{ .Values.server.maxBodyBytes | quote }}
+              {{- else }}
+              value: {{ .Values.server.maxBodyBytes | int64 | toString | quote }}
+              {{- end }}
+            {{- end }}
             {{- if  .Values.server.databaseDialect }}
             - name: GOTIFY_DATABASE_DIALECT
               value: {{ .Values.server.databaseDialect | quote }}

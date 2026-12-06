@@ -64,6 +64,7 @@ Chart version 0.9.0 switches the image to Gotify 3, which contains breaking chan
 | server.databaseDialect | string | `"sqlite3"` | select database kind (sqlite3, mysql, postgres) |
 | server.defaultUserName | string | `"admin"` | default user |
 | server.defaultUserPassword | string | `"admin"` | default user password |
+| server.maxBodyBytes | string | `""` | maximum request body size in bytes (Gotify >= 3.2). Empty uses Gotify's default (10 MiB), 0 disables the limit |
 | server.passstrength | int | `10` | minimal password length |
 | server.registration | bool | `false` | is user registration enabled? |
 | server.responseHeaders | string | `""` | additional response headers as JSON map (Gotify >= 3), e.g. '{"Access-Control-Allow-Origin":"*","Access-Control-Allow-Methods":"GET,POST"}' |
