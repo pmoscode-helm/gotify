@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
+## Unreleased
+
+<small>[Compare with latest](https://github.com/pmoscode-helm/gotify/compare/gotify-0.10.0...HEAD)</small>
+
+<!-- insertion marker -->
 ## [gotify-0.10.0](https://github.com/pmoscode-helm/gotify/releases/tag/gotify-0.10.0) - 2026-12-05
 
 <small>[Compare with gotify-0.9.0](https://github.com/pmoscode-helm/gotify/compare/gotify-0.9.0...gotify-0.10.0)</small>
