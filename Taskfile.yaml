@@ -8,7 +8,7 @@ dotenv: ['.env']
 # - https://github.com/mbenabda/helm-local-chart-version (install it outside an GIT repo!)
 # - https://github.com/norwoodj/helm-docs
 # - https://github.com/helm-unittest/helm-unittest/
-# - https://github.com/pawamoy/git-changelog
+# - https://github.com/pawamoy/git-changelog (pin to 2.4.0: `pipx install git-changelog==2.4.0 && pipx pin git-changelog`; newer versions ignore gotify-x.y.z tags and put every release under "Unreleased")
 
 tasks:
   package:
