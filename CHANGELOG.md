@@ -6,11 +6,15 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
-## Unreleased
+## [gotify-0.11.0](https://github.com/pmoscode-helm/gotify/releases/tag/gotify-0.11.0) - 2026-12-06
 
-<small>[Compare with latest](https://github.com/pmoscode-helm/gotify/compare/gotify-0.10.0...HEAD)</small>
+<small>[Compare with gotify-0.10.0](https://github.com/pmoscode-helm/gotify/compare/gotify-0.10.0...gotify-0.11.0)</small>
 
-<!-- insertion marker -->
+### Features
+
+- make max request body size configurable ([a12b6cf](https://github.com/pmoscode-helm/gotify/commit/a12b6cf12e3397bc6d5c00a4dce1e7ed3771c6ed) by Peter Motzko).
+- update image to v 3.2.0 ([e6c6d5b](https://github.com/pmoscode-helm/gotify/commit/e6c6d5bb89aa5954f91b4b029f3f9be0c81f7282) by Peter Motzko).
+
 ## [gotify-0.10.0](https://github.com/pmoscode-helm/gotify/releases/tag/gotify-0.10.0) - 2026-12-05
 
 <small>[Compare with gotify-0.9.0](https://github.com/pmoscode-helm/gotify/compare/gotify-0.9.0...gotify-0.10.0)</small>
