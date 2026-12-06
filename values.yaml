@@ -19,6 +19,8 @@ server:
   responseHeaders: ""
   # -- allowed origins for the websocket stream as comma-separated list (Gotify >= 3), e.g. "a.example.com,b.example.com"
   streamAllowedOrigins: ""
+  # -- maximum request body size in bytes (Gotify >= 3.2). Empty uses Gotify's default (10 MiB), 0 disables the limit
+  maxBodyBytes: ""
   # -- select database kind (sqlite3, mysql, postgres)
   databaseDialect: sqlite3
   # -- set connection string for mysql (gotify:secret@/gotifydb?charset=utf8&parseTime=True&loc=Local) or postgresql (host=localhost port=3306 user=gotify dbname=gotify password=secret)
