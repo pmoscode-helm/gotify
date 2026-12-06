@@ -6,16 +6,23 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 <!-- insertion marker -->
-## Unreleased
+## [gotify-0.10.0](https://github.com/pmoscode-helm/gotify/releases/tag/gotify-0.10.0) - 2026-12-05
 
-<small>[Compare with latest](https://github.com/pmoscode-helm/gotify/compare/gotify-0.8.1...HEAD)</small>
+<small>[Compare with gotify-0.9.0](https://github.com/pmoscode-helm/gotify/compare/gotify-0.9.0...gotify-0.10.0)</small>
+
+### Bug Fixes
+
+- skip plugin verification for helm-unittest install on Helm 4 ([45d4b71](https://github.com/pmoscode-helm/gotify/commit/45d4b7146afacdadf2db39753d8d60e6ccbc8681) by Peter Motzko).
+
+## [gotify-0.9.0](https://github.com/pmoscode-helm/gotify/releases/tag/gotify-0.9.0) - 2026-10-18
+
+<small>[Compare with gotify-0.8.1](https://github.com/pmoscode-helm/gotify/compare/gotify-0.8.1...gotify-0.9.0)</small>
 
 ### Features
 
 - update image to v 3.1.1 ([9c21c9c](https://github.com/pmoscode-helm/gotify/commit/9c21c9c492d96923a76cd0a8f61e1500810d252b) by Peter Motzko).
-- update image to v 2.9.1 ([5cf8900](https://github.com/pmoscode-helm/gotify/commit/5cf8900189972f5b3ca290d9a21896696f3f65a3) by Peter Motzko).
+- update image to v 2.9.1 ([91235d3](https://github.com/pmoscode-helm/gotify/commit/91235d3cec56201db1715bdb310f68f83375aeef) by Peter Motzko).
 
-<!-- insertion marker -->
 ## [gotify-0.8.1](https://github.com/pmoscode-helm/gotify/releases/tag/gotify-0.8.1) - 2026-02-16
 
 <small>[Compare with gotify-0.8.0](https://github.com/pmoscode-helm/gotify/compare/gotify-0.8.0...gotify-0.8.1)</small>
