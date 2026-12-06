@@ -3,7 +3,7 @@ name: gotify
 description: Gotify - a simple server for sending and receiving messages
 
 type: application
-version: 0.9.0
+version: 0.10.0
 appVersion: "3.1.1"
 
 home: https://gotify.net/

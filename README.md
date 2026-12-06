@@ -1,5 +1,5 @@
 # gotify Helm Chart
-![Version: 0.9.0](https://img.shields.io/badge/Version-0.9.0-informational?style=flat-square)
+![Version: 0.10.0](https://img.shields.io/badge/Version-0.10.0-informational?style=flat-square)
 [![Artifact Hub](https://img.shields.io/endpoint?url=https://artifacthub.io/badge/repository/gotify)](https://artifacthub.io/packages/search?repo=gotify)
 
 From https://gotify.net/:
@@ -74,6 +74,7 @@ Chart version 0.9.0 switches the image to Gotify 3, which contains breaking chan
 | serviceAccount.annotations | object | `{}` | add annotations to serviceAccount |
 | serviceAccount.create | bool | `true` | enable serviceAccount |
 | serviceAccount.name | string | `""` | name of the serviceAccount (will be generated if empty) |
+| updateStrategy.type | string | `"RollingUpdate"` |  |
 
 ## Maintainers
 
